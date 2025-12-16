@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+pandas
+numpy
+statsmodels
+gradio
+plotly
+sqlalchemy
+aiosqlite
+requests
